@@ -1,6 +1,6 @@
 # Hi, I'm Vivek Saini 👋
 
-### Aspiring AI Engineer | Full Stack Developer
+### Aspiring AI Engineer | Full Stack Developer|
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6C63FF&width=600&lines=Aspiring+AI+Engineer;Full+Stack+Developer;Building+AI+Powered+Applications;Turning+Ideas+Into+Code" alt="Typing SVG" />
 
