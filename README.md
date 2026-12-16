@@ -1,4 +1,4 @@
-# Hi, I'm Vivek Saini 👋
+# Hi, I'm Vivek Saini 
 
 ### Aspiring AI Engineer | Full Stack Developer
 
