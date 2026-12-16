@@ -8,16 +8,16 @@ B.Tech graduate in **Artificial Intelligence & Machine Learning** with hands-on 
 
 Passionate about software development, AI-powered applications, and exploring innovative technologies to solve real-world problems.
 
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning (2022–2026)
-- 💼 Former Frontend Developer Intern at ElevanceSkills
-- 🤖 Interested in Artificial Intelligence and AI Engineering
-- 💻 Experienced in React.js, Python, FastAPI and PostgreSQL
-- 🚀 Building modern web applications and exploring AI technologies
-- 🎯 Career Goal: To become an AI Engineer and develop intelligent solutions
+- B.Tech in Artificial Intelligence & Machine Learning (2022–2026)
+- Former Frontend Developer Intern at ElevanceSkills
+- Interested in Artificial Intelligence and AI Engineering
+- Experienced in React.js, Python, FastAPI and PostgreSQL
+- Building modern web applications and exploring AI technologies
+- Career Goal: To become an AI Engineer and develop intelligent solutions
 
----
 
-## 🛠️ Technical Skills
+
+##  Technical Skills
 
 ### Programming Languages
 
@@ -37,9 +37,9 @@ Passionate about software development, AI-powered applications, and exploring in
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🤖 1. VEXA – AI Chat Application
+###  1. VEXA – AI Chat Application
 
 An AI-powered chat application developed using React.js and modern web technologies.
 
@@ -51,7 +51,7 @@ An AI-powered chat application developed using React.js and modern web technolog
 
 **Technologies:** React.js | JavaScript | AI API | Fetch API | Firebase Authentication | Vite | Vercel
 
-### 🎬 2. Movie Search Application
+###  2. Movie Search Application
 
 A movie discovery application integrated with the TMDB API.
 
@@ -65,7 +65,7 @@ A movie discovery application integrated with the TMDB API.
 
 ---
 
-## 💼 Professional Experience
+##  Professional Experience
 
 ### Frontend Developer Intern | ElevanceSkills
 
@@ -77,7 +77,7 @@ A movie discovery application integrated with the TMDB API.
 
 ---
 
-## 🎓 Education
+##  Education
 
 ### Bachelor of Technology (B.Tech)
 
@@ -90,7 +90,7 @@ Shri Ram College of Engineering and Management, Banmore, Madhya Pradesh
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=saini06vivek&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" />
@@ -103,7 +103,7 @@ Shri Ram College of Engineering and Management, Banmore, Madhya Pradesh
 
 ---
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <p align="left">
   <a href="https://github.com/saini06vivek">
